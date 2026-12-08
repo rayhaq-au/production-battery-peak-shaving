@@ -4,9 +4,25 @@ How much smaller can a battery be if a factory can delay a few production batche
 
 ## Main results
 
-- **Synthetic factory.** At a 250 kW grid limit and a 100 kW battery power limit, allowing up to 60 minutes of delay per batch reduced nominal storage from **223.68 kWh to 92.11 kWh**, a **58.8% reduction**, while completing all eight batches by their deadlines. [Delay sweep](results/study06_delay_sensitivity.csv)
-- **Measured LG 30 load.** Both optimized dispatch and headroom control held the 2017 grid peak to **134.8 kW** from **168.5 kW** with **36.68 kWh** of storage and a 40 kW battery power limit. The headroom controller charges when the grid has spare capacity below the cap and discharges when factory demand would exceed it. [Full-year dispatch chart](results/step7_LG30_20170101_365d_P40_headroom_full_year.png)
-- **Annual tariff scenarios.** At the Westnetz benchmark, the cost-optimal battery saved about **€151/year for LG 30** and **€146/year for LG 21**, after annualized investment, maintenance, and energy losses. Both profiles favored zero battery capacity at the Berlin rate. The high-load gap case reduced those Westnetz savings to about **€48/year** and **€0/year**, respectively. [Plant comparison](results/plant_tariffs_2017_P40_ranking.csv)
+### Batch-start flexibility in the synthetic factory
+
+Allowing up to **60 minutes of delay per batch** reduced the required battery capacity by **58.8%**, from **223.68 to 92.11 kWh**. The grid limit stayed at 250 kW, the battery power limit was 100 kW, and all eight batches met their deadlines.
+
+![MATLAB delay sweep showing required battery capacity falling as allowed batch delay increases, with the scheduling-only peak plotted below](results/study06_delay_sensitivity.png)
+
+At 60 minutes of flexibility, scheduling alone still reached 350 kW. Scheduling first met the 250 kW limit without a battery at the 120-minute delay setting. [Delay sweep data](results/study06_delay_sensitivity.csv)
+
+### Full-year battery dispatch on measured demand
+
+Using the measured 2017 LG 30 load, optimized dispatch and headroom control both cut the annual grid peak by **20%**, from **168.5 to 134.8 kW**. The simulated battery had **36.68 kWh** of nominal capacity and a 40 kW power limit.
+
+![MATLAB full-year LG 30 results showing battery sizing, daily grid peaks, daily charging and discharging energy, and daily state-of-charge ranges](results/step7_LG30_20170101_365d_P40_headroom_full_year.png)
+
+The headroom controller charges when there is room below the grid limit and discharges when factory demand would exceed it. The chart summarizes 15-minute dispatch as daily peaks, energy totals, and state-of-charge ranges. [Monthly peak data](results/step7_LG30_20170101_365d_P40_monthly_peaks.csv)
+
+### Annual tariff scenarios
+
+At the 2017 Westnetz benchmark, the cost-optimal LG 30 design cut the peak by **9.5%** and saved about **€151/year** after annualized investment, maintenance, and energy losses. The corresponding LG 21 design saved about **€146/year**. Both profiles favored zero battery capacity at the Berlin rate. Filling the missing December intervals with the observed December peak reduced modeled Westnetz savings to about **€48/year** for LG 30 and **€0/year** for LG 21. [Plant comparison](results/plant_tariffs_2017_P40_ranking.csv)
 
 ## Reproduce the studies
 
@@ -25,7 +41,7 @@ plants = study10_plant_tariff_comparison;
 | --- | --- |
 | 01–03 | Synthetic factory load, rule-based battery dispatch, and minimum storage for a fixed production schedule |
 | 04–06 | Scheduling with job and machine constraints, joint scheduling and storage, and sensitivity to allowed delay |
-| 07–08 | Measured-load battery sizing and economic screening from a shorter measurement window |
+| 07–08 | Battery sizing and dispatch for the full year, followed by economic screening for a shorter window |
 | 09–10 | Full-year tariff sensitivity for one plant and comparison across the 2017 profiles |
 
 Study 07 defaults to all of 2017. Set `NumDays=30` for the January example. The scripts write plots and data tables to `results/`.
