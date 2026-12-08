@@ -1,0 +1,7 @@
+/archive/
+/results/*
+/Data/*.pdf
+/Production Scheduling and Battery Sizing - MATLAB Report.docx
+*.asv
+*.m~
+~$*.docx

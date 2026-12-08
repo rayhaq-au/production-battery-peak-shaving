@@ -1,0 +1,6 @@
+TariffCase,DemandCharge_EUR_per_kW_year,TariffSource,AnnualGridPeak_kW,AnnualPeakReduction_pct,BatteryPower_kW,BatteryCapacity_kWh,Investment_EUR,AnnualDemandSaving_EUR,AnnualLossCost_EUR,AnnualEquipmentAndOM_EUR,AnnualNetSavings_EUR
+Berlin,35.19,https://www.stromnetz.berlin/files/globalassets/dokumente/entgelte/zugang/entgelte-01.01.2017/nne-b-2017.pdf#page=3,168.5,0,0,0,0,0,0,0,0
+Interpolated,47.335,,168.5,0,0,0,0,0,0,0,0
+Interpolated,59.48,,168.5,0,0,0,0,0,0,0,0
+Interpolated,71.625,,168.5,0,0,0,0,0,0,0,0
+Westnetz,83.77,https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblaetter-westnetz-strom-2017.pdf#page=1,152.500000000081,9.49554896137644,15.9999999999193,5.26315789471482,7878.94736839024,1340.31999999324,0.607686980599394,1188.6807023949,151.03161061774

@@ -1,0 +1,7 @@
+PeakReduction_pct,GridLimit_kW,MinDischargePower_kW,MinNominalCapacity_kWh,AchievedGridPeak_kW,Status
+0,168.5,0,0,168.5,Feasible
+5,160.075,8.42500000000001,2.77138157894737,160.075,Feasible
+10,151.65,16.85,6.10197368421052,151.65,Feasible
+15,143.225,25.275,15.8357524671053,143.225,Feasible
+20,134.8,33.7,36.6776315789473,134.8,Feasible
+25,126.375,42.125,NaN,NaN,Insufficient battery power

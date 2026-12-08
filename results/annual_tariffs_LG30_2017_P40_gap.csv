@@ -1,0 +1,3 @@
+TariffCase,DemandCharge_EUR_per_kW_year,TariffSource,AnnualNetSavings_EUR,HighLoadGapNetSavings_EUR
+Berlin,35.19,https://www.stromnetz.berlin/files/globalassets/dokumente/entgelte/zugang/entgelte-01.01.2017/nne-b-2017.pdf#page=3,0,0
+Westnetz,83.77,https://www.westnetz.de/content/dam/revu-global/westnetz/documents/ueber-westnetz/unser-netz/netzentgelte-strom/preisblaetter-westnetz-strom-2017.pdf#page=1,151.03161061774,47.8123049563474
